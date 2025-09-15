@@ -11,8 +11,7 @@ import { Skills } from './Components/Skills/Skills';
 import { useEffect, useState } from 'react';
 
 function App() {
-
-
+  
 
   return (
     <div className="App">
@@ -20,7 +19,8 @@ function App() {
         <Navbar />
         <div className='main-content'>
           <Routes>
-            <Route path='/' element={<About />} />
+            {/* <Route path='/' element={<About />} /> */}
+             <Route index element={<About />} />
             <Route path='/about' element={<About />} />
             <Route path='/skills' element={<Skills />} />
             <Route path='/experience' element={<Experience />} />

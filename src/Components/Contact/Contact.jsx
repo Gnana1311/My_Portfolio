@@ -9,11 +9,11 @@ export const Contact = () => {
        <div className="main">
        <div className="details">
             <div className="text">Email Id : </div>
-            <div className="content">sasankbavirisetti@gmail.com</div>
+            <div className="content">gnanabavirisetti@gmail.com</div>
         </div>
         <div className="details">
             <div className="text">Phone Number : </div>
-            <div className="content">9392410329</div>
+            <div className="content">9381001973</div>
         </div>
        </div>
        {/* <h1 className='or'>(or)  Email Below</h1>

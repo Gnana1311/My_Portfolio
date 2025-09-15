@@ -9,21 +9,22 @@ export const Projects = () => {
     <div className='projects'>
       <div className="project">
         <div className="head"><h1>Food Tracker using MERN </h1>
-          <Link to='https://github.com/SasankBavirisetti/Food_tracker'>source code</Link></div>
+          <Link to='https://github.com/Gnana1311/Food_Tracker'>source code</Link></div>
         <video src={foodtracker} className='projects-video' controls></video>
       </div>
       <div className="project">
         <div className="head">
           <h1>CRUD Application using MERN </h1>
-          <Link to='https://github.com/SasankBavirisetti/crud_mern'>source code</Link></div>
+          <Link to='https://github.com/Gnana1311/Crud_Mern'>source code</Link></div>
         <video src={crud} className='projects-video' controls></video>
       </div>
-      <div className="project">
+      
+      {/* <div className="project">
         <div className="head">
           <h1>CRUD using Java Full Stack ( React & SpringBoot )  </h1>
           <Link to='https://github.com/SasankBavirisetti/crud_java_fullstack'>source code</Link></div>
         <video src={crud} className='projects-video' controls></video>
-      </div>
+      </div> */}
     </div>
   )
 }

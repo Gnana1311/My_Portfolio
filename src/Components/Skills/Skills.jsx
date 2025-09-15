@@ -31,21 +31,21 @@ export const Skills = () => {
                         <img src={express} alt="express" />
                         <img src={react} alt="react" />
                         <img src={node} alt="node" />
-                        <img src={springboot} alt="springboot" />
+                        {/* <img src={springboot} alt="springboot" /> */}
                         </td>
                 </tr>
                 <tr>
                     <th>Programming Language</th>
                     <td>
-                        <img src={java} alt="java" />
+                        {/* <img src={java} alt="java" /> */}
                         <img src={python} alt="python" />
                         </td>
                 </tr>
                 <tr>
                     <th>Databases</th>
                     <td>
-                        <img src={sql} alt="java" />
-                        <img src={mongo} alt="python" />
+                        <img src={sql} alt="sql" />
+                        <img src={mongo} alt="mongo" />
                         </td>
                 </tr>
             </table>

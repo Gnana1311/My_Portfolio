@@ -6,7 +6,7 @@ export const Navbar = () => {
     return (
         <div className='navbar'>
             <div className="heading">
-                <h1>Sasank Bavirisetti</h1>
+                <h1>Gnana Bavirisetti</h1>
             </div>
             <div >
                 <ul className="links">
